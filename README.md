@@ -26,3 +26,17 @@ Review pricing and shipping costs for Tables, starting with the East region.
 
 ## Tools
 Python, Pandas, Matplotlib, Jupyter Notebook
+
+
+## Project 2: Customer Analysis ##
+
+### Goal
+Find out which customers bring the most sales and profit.
+
+### Key Findings
+- Three of the top 5 customers by sales are also in the top 5 by profit.
+- Tom Ashbrook is a top-sales customer with a healthy profit margin of about 32%. He only misses the top 5 by profit.
+- Sean Miller is a top-sales customer but earns less profit, mainly because of a loss of about $1,800 on Machines.
+
+### Notebook
+project2-customers.ipynb
