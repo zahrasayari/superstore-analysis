@@ -3,3 +3,5 @@
 .venv/
 .env
 *.csv
+ipynb-checkpoints/ 
+data/
