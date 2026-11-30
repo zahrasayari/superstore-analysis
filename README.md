@@ -40,3 +40,11 @@ Find out which customers bring the most sales and profit.
 
 ### Notebook
 project2-customers.ipynb
+
+## Conclusion
+
+- Three of the top 5 customers by sales are also in the top 5 by profit.
+- Tom Ashbrook is a top-sales customer with a healthy profit margin of about 32%. He only misses the top 5 by profit.
+- Sean Miller is a top-sales customer but his overall profit margin is about -7.9%, mainly because of a loss of about $1,800 on Machines.
+
+**Takeaway:** High sales do not always mean high profit. Machines purchases should be reviewed for customers like Sean Miller.
